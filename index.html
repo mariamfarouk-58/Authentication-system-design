@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Smart Login System</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="./css/bootstrap.min.css">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="container d-flex justify-content-center align-items-center vh-100">
+    <div class="login-box p-5 shadow-lg text-center fade-in">
+      <h2 class="text-info mb-4">Smart Login System</h2>
+
+      <!-- Login Form -->
+      <form id="loginForm" onsubmit="login(event)">
+        <input type="email" id="loginEmail" class="form-control bg-transparent text-white border-info mb-3" placeholder="Enter your email">
+        <input type="password" id="loginPass" class="form-control bg-transparent text-white border-info mb-3" placeholder="Enter your password">
+        <p id="loginError" class="text-danger small"></p>
+        <button class="btn btn-outline-info w-100 mb-3">Login</button>
+        <p class="text-white">Don’t have an account? 
+          <a href="#" class="text-info text-decoration-none" onclick="showRegister()">Sign Up</a>
+        </p>
+      </form>
+
+      <!-- Register Form -->
+      <form id="registerForm" class="d-none" onsubmit="register(event)">
+        <input type="text" id="name" class="form-control bg-transparent text-white border-info mb-3" placeholder="Enter your name">
+        <input type="email" id="email" class="form-control bg-transparent text-white border-info mb-3" placeholder="Enter your email">
+        <input type="password" id="password" class="form-control bg-transparent text-white border-info mb-3" placeholder="Enter your password">
+        <input type="password" id="confirm" class="form-control bg-transparent text-white border-info mb-3" placeholder="Confirm password">
+        <p id="regError" class="text-danger small"></p>
+        <button class="btn btn-outline-info w-100 mb-3">Sign Up</button>
+        <p class="text-white">Already have an account? 
+          <a href="#" class="text-info text-decoration-none" onclick="showLogin()">Login</a>
+        </p>
+      </form>
+
+      <!-- Home Section -->
+      <div id="homeSection" class="d-none text-white">
+        <h3 id="welcomeUser" class="mb-4"></h3>
+        <button class="btn btn-outline-danger w-100" onclick="logout()">Logout</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="./js/bootstrap.bundle.min.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
